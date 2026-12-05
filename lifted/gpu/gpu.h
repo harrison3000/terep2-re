@@ -315,11 +315,11 @@ void DOS3Call(cpu_ctx*);
 
 #define CLAMP16(_val) ({  \
     int32_t out = (_val); \
-    if(out > 32000){      \
-        out = 32000;      \
+    if (out > 32760){     \
+        out = 32760;      \
     }                     \
-    if(out < -32000){     \
-        out = -32000;     \
+    if (out < -32760){    \
+        out = -32760;     \
     }                     \
     out;                  \
 })
